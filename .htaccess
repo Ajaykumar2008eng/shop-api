@@ -1,0 +1,2 @@
+# Lets PHP read the Authorization header on XAMPP (Apache)
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
